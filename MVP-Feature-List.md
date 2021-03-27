@@ -3,7 +3,6 @@
      * Users cannot purchase music when not logged in
      * When logged in the user is directed the stream 
      * When logged out, the user is directed to the sign in page
-***
 # A production README file
      * Brief explanation of what the app is and does
      * Link to live site
@@ -13,7 +12,6 @@
      * Discussion of both challenges faced and the way I solved them
      * Code snippets to highlight the best code
      * How to start a development environment
-***
 # Hosting on Heroku
 
 # Listen to music
@@ -21,11 +19,9 @@
      * After purchase get access to whole song
      * Allow for either downloads or streaming
      * Users have a list of music that they have purchased
-***
 # Upload music
      * Allow artists to create an artist page
      * Artists can upload music, either singles or albums
-***
 # Search for songs and artists
 
 # Listen count on songs
