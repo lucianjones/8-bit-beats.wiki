@@ -3,7 +3,6 @@
      * Users cannot purchase music when not logged in
      * When logged in the user is directed the stream 
      * When logged out, the user is directed to the sign in page
-#
 ***
 # A production README file
      * Brief explanation of what the app is and does
