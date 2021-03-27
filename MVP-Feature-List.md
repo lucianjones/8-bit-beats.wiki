@@ -16,7 +16,7 @@
      * How to start a development environment
 ***
 # Hosting on Heroku
-***
+
 # Listen to music
      * Users can listen to samples of music before purchasing
      * After purchase get access to whole song
@@ -28,6 +28,6 @@
      * Artists can upload music, either singles or albums
 ***
 # Search for songs and artists
-***
+
 # Listen count on songs
      * Show most listened to songs
