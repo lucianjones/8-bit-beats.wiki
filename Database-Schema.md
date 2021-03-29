@@ -7,7 +7,6 @@
 |    username | string     | not null, unique  |
 | hashedPassword | string.binary | not null, unique
 | email |  string | not null, indexed, unique|
-| songsId | int | foreign key |
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
 
@@ -33,8 +32,6 @@
 |-------------|------------|------------|
 |     id      |  integer   | not null, primary key     |
 | name |  string    | not null|
-| songsId      |  integer   | not null, foreign Key |
-| albumsId | integer | not null, foreign Key |
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
 
@@ -45,7 +42,6 @@
 |-------------|------------|------------|
 |     id      |  integer   | not null, primary key  |
 | name |  string | not null|
-| songsId |  integer | not null, foreign key|
 | artistsId | integer | not null, foreign Key |
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
