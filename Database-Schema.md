@@ -1,5 +1,3 @@
-![Screenshot_2021-03-26 A Free Database Designer for Developers and Analysts](https://user-images.githubusercontent.com/63375283/112876904-12ce4680-9094-11eb-984c-e1fba2f350bf.png)
-
 
 # Users
 
